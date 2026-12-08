@@ -2,11 +2,11 @@
 
 <img src="hero.svg" alt="Hi, I'm Syeda Maryam Ali" width="100%"/>
 
-<a href="https://www.linkedin.com/in/syeda-maryam-5408382aa"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a> <a href="https://mail.google.com/mail/?view=cm&fs=1&to=syedamaryam026@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a> <a href="https://github.com/syeda804"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
+<a href="https://www.linkedin.com/in/syeda-maryam-5408382aa"><img src="btn-linkedin.svg" alt="LinkedIn" height="48"/></a> <a href="https://mail.google.com/mail/?view=cm&fs=1&to=syedamaryam026@gmail.com"><img src="btn-gmail.svg" alt="Gmail" height="48"/></a> <a href="https://github.com/syeda804"><img src="btn-github.svg" alt="GitHub" height="48"/></a>
 
 <br/>
 
-<img src="https://komarev.com/ghpvc/?username=syeda804&style=for-the-badge&color=7c3aed&label=PROFILE+VIEWS" alt="Profile views"/> <img src="https://img.shields.io/github/followers/syeda804?style=for-the-badge&color=7c3aed&label=FOLLOWERS&logo=github&logoColor=white" alt="Followers"/>
+<img src="https://komarev.com/ghpvc/?username=syeda804&style=for-the-badge&color=7c3aed&labelColor=1a0f40&label=PROFILE+VIEWS" alt="Profile views"/> <img src="https://img.shields.io/github/followers/syeda804?style=for-the-badge&color=7c3aed&labelColor=1a0f40&label=FOLLOWERS&logo=github&logoColor=white" alt="Followers"/>
 
 <img src="d-about.svg" alt="About" width="100%"/>
 
@@ -20,7 +20,7 @@
 
 <a href="https://github.com/syeda804"><img src="featured.svg" alt="EventHub" width="100%"/></a>
 
-🔗 Repo: [github.com/syeda804/eventhub](https://github.com/syeda804)
+<a href="https://github.com/syeda804"><img src="btn-repo.svg" alt="Repo: github.com/syeda804/eventhub" height="48"/></a>
 
 <img src="d-other.svg" alt="Other Projects" width="100%"/>
 
@@ -40,8 +40,6 @@
 
 <img src="connect.svg" alt="Let's build something great together!" width="100%"/>
 
-<a href="https://www.linkedin.com/in/syeda-maryam-5408382aa"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a> <a href="https://mail.google.com/mail/?view=cm&fs=1&to=syedamaryam026@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-
-**⭐ From Syeda Maryam Ali ([syeda804](https://github.com/syeda804)) — thanks for stopping by!**
+<a href="https://www.linkedin.com/in/syeda-maryam-5408382aa"><img src="btn-linkedin.svg" alt="LinkedIn" height="48"/></a> <a href="https://mail.google.com/mail/?view=cm&fs=1&to=syedamaryam026@gmail.com"><img src="btn-gmail.svg" alt="Gmail" height="48"/></a>
 
 </div>
